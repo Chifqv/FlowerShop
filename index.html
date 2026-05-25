@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>FloraMagic | Магазин цветов — Корзина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+    <header class="header">
+        <div class="container header-container">
+            <div class="header-logo">
+                <h1>FloraMagic</h1>
+                <span class="tagline">цветы с душой</span>
+            </div>
+            <div class="header-right">
+                <div class="header-contacts">
+                    <a>+7 (495) 123-45-67</a>
+                    <span class="divider">|</span>
+                    <a>hello@floramagic.ru</a>
+                </div>
+                <!-- Иконка корзины -->
+                <div class="cart-icon-wrapper">
+                    <button class="cart-icon-btn" id="cartIconBtn">
+                        <svg class="cart-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-badge" id="cartCounter">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="slider-section">
+        <div class="container slider-container">
+            <div class="slider">
+                <div class="slides">
+                    <div class="slide active">
+                        <img src="https://images.wallpaperscraft.ru/image/single/buket_tsvety_kompozitsiia_137663_3840x2160.jpg" alt="Букет">
+                        <div class="slide-caption">Цветы на любой вкус!</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.wallpaperscraft.ru/image/single/roza_tsvetok_rozovyj_724846_3840x2160.jpg" alt="Розы">
+                        <div class="slide-caption">Букеты на любой случай!</div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.wallpaperscraft.ru/image/single/romashki_tsvety_belyj_142717_3840x2160.jpg" alt="Ромашки">
+                        <div class="slide-caption">Подарки для всех возрастов!</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev">&#10094;</button>
+                <button class="slider-btn next">&#10095;</button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active-dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <nav class="catalog-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#main-section" class="nav-link">Главная</a></li>
+                <li><a href="#flowers-section" class="nav-link">Цветы</a></li>
+                <li><a href="#bouquets-section" class="nav-link">Готовые букеты</a></li>
+                <li><a href="#gifts-section" class="nav-link">Подарки</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Динамическая поисковая строка -->
+    <div class="container">
+        <div class="search-bar">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="liveSearchInput" placeholder="Поиск букетов, цветов, подарков... Название или описание" autocomplete="off">
+            <button class="search-reset" id="searchResetBtn" aria-label="Сбросить поиск">✕</button>
+        </div>
+    </div>
+
+    <section class="catalog">
+        <div class="container">
+            <div id="main-section" class="catalog-section">
+                <h2 class="section-title">Главная</h2>
+                <div class="products-grid" data-section="main">
+                    <div class="product-card" data-id="hit-sezona" data-name="Хит сезона" data-price="2990" data-desc="Сборная композиция из пионов">
+                        <div class="product-img">💐</div>
+                        <h3>Хит сезона</h3>
+                        <p>Сборная композиция из пионов</p>
+                        <span class="price">2 990 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="novinka" data-name="Новинка" data-price="1890" data-desc="Букет Солнечное настроение">
+                        <div class="product-img">🌻</div>
+                        <h3>Новинка</h3>
+                        <p>Букет "Солнечное настроение"</p>
+                        <span class="price">1 890 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="akciya" data-name="Акция" data-price="1290" data-desc="Скидка 20% на монобукеты">
+                        <div class="product-img">🌸</div>
+                        <h3>Акция</h3>
+                        <p>Скидка 20% на монобукеты</p>
+                        <span class="price">от 1 290 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="flowers-section" class="catalog-section">
+                <h2 class="section-title">Цветы</h2>
+                <div class="products-grid" data-section="flowers">
+                    <div class="product-card" data-id="rosy-elitnye" data-name="Розы элитные" data-price="3490" data-desc="Эквадор 50 см 25 шт">
+                        <div class="product-img">🌹</div>
+                        <h3>Розы элитные</h3>
+                        <p>Эквадор, 50 см, 25 шт</p>
+                        <span class="price">3 490 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="tyulpany" data-name="Тюльпаны" data-price="1290" data-desc="Нежные 15 шт весна">
+                        <div class="product-img">🌷</div>
+                        <h3>Тюльпаны</h3>
+                        <p>Нежные, 15 шт, весна</p>
+                        <span class="price">1 290 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="piony" data-name="Пионы" data-price="1990" data-desc="Махровые 5 шт">
+                        <div class="product-img">🌺</div>
+                        <h3>Пионы</h3>
+                        <p>Махровые, 5 шт</p>
+                        <span class="price">1 990 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="hrizantemy" data-name="Хризантемы" data-price="1490" data-desc="Кустовые разноцветные">
+                        <div class="product-img">🌼</div>
+                        <h3>Хризантемы</h3>
+                        <p>Кустовые, разноцветные</p>
+                        <span class="price">1 490 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bouquets-section" class="catalog-section">
+                <h2 class="section-title">Готовые букеты</h2>
+                <div class="products-grid" data-section="bouquets">
+                    <div class="product-card" data-id="nezhnost" data-name="Нежность" data-price="3290" data-desc="Розы эустома зелень">
+                        <div class="product-img">💗</div>
+                        <h3>Нежность</h3>
+                        <p>Розы + эустома, зелень</p>
+                        <span class="price">3 290 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="lyubov" data-name="Любовь" data-price="4590" data-desc="Бордовые розы 21 шт">
+                        <div class="product-img">❤️</div>
+                        <h3>Любовь</h3>
+                        <p>Бордовые розы, 21 шт</p>
+                        <span class="price">4 590 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="vesenniy" data-name="Весенний" data-price="2490" data-desc="Тюльпаны ирисы гипсофила">
+                        <div class="product-img">🌿</div>
+                        <h3>Весенний</h3>
+                        <p>Тюльпаны, ирисы, гипсофила</p>
+                        <span class="price">2 490 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="gifts-section" class="catalog-section">
+                <h2 class="section-title">Подарки</h2>
+                <div class="products-grid" data-section="gifts">
+                    <div class="product-card" data-id="otkrytka" data-name="Открытка ручной работы" data-price="350" data-desc="С пожеланиями скрапбукинг">
+                        <div class="product-img">💌</div>
+                        <h3>Открытка ручной работы</h3>
+                        <p>С пожеланиями, в стиле скрапбукинг</p>
+                        <span class="price">350 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="bear" data-name="Плюшевый мишка" data-price="990" data-desc="30 см в подарок к букету">
+                        <div class="product-img">🧸</div>
+                        <h3>Плюшевый мишка</h3>
+                        <p>30 см, в подарок к букету</p>
+                        <span class="price">990 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="candies" data-name="Конфеты ручной работы" data-price="1190" data-desc="Набор 12 шт премиум">
+                        <div class="product-img">🍫</div>
+                        <h3>Конфеты ручной работы</h3>
+                        <p>Набор 12 шт, премиум</p>
+                        <span class="price">1 190 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                    <div class="product-card" data-id="vase" data-name="Ваза для цветов" data-price="1490" data-desc="Стекло дизайнерская форма">
+                        <div class="product-img">🏺</div>
+                        <h3>Ваза для цветов</h3>
+                        <p>Стекло, дизайнерская форма</p>
+                        <span class="price">1 490 ₽</span>
+                        <button class="btn-order">Заказать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h4>FloraMagic</h4>
+                <p>Магазин свежих цветов с доставкой по Москве.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul class="footer-contacts">
+                    <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+                    <li><a href="mailto:hello@floramagic.ru">hello@floramagic.ru</a></li>
+                    <li>г. Москва, ул. Цветочная, 15</li>
+                    <li>Ежедневно 09:00 – 21:00</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Соцсети</h4>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Telegram</a>
+                    <a href="#">VK</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FloraMagic — цветы для важных моментов</p>
+        </div>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
